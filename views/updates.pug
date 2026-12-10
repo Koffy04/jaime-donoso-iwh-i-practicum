@@ -1,0 +1,20 @@
+doctype html
+html
+  head
+    title= title
+    meta(name="viewport" content="width=device-width, initial-scale=1")
+    link(rel="stylesheet", href="/css/style.css")
+  body
+    h1 Update Custom Object Form
+    a(href="/") Return to the homepage
+    form(action="/update-cobj" method="POST")
+      div
+        label(for="name") Name:
+        input(type="text" name="name" id="name" required)
+      div
+        label(for="tipo") Tipo:
+        input(type="text" name="tipo" id="tipo" required)
+      div
+        label(for="generacion") Generacion:
+        input(type="number" name="generacion" id="generacion" required)
+      button(type="submit") Submit
